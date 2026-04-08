@@ -1,0 +1,12 @@
+[
+  { "id": "1", "topic": "#AIRevolution", "votes": 124500, "category": "Technology" },
+  { "id": "2", "topic": "#ClimateAction2026", "votes": 98200, "category": "Environment" },
+  { "id": "3", "topic": "#WorldCupFinal", "votes": 87650, "category": "Sports" },
+  { "id": "4", "topic": "#MarsColony", "votes": 76100, "category": "Science" },
+  { "id": "5", "topic": "#CryptoSurge", "votes": 65800, "category": "Finance" },
+  { "id": "6", "topic": "#GenZVotes", "votes": 54320, "category": "Politics" },
+  { "id": "7", "topic": "#VRWorkplace", "votes": 43900, "category": "Technology" },
+  { "id": "8", "topic": "#OceanCleanup", "votes": 38700, "category": "Environment" },
+  { "id": "9", "topic": "#StreamingWars", "votes": 32100, "category": "Entertainment" },
+  { "id": "10", "topic": "#QuantumLeap", "votes": 28400, "category": "Science" }
+]
